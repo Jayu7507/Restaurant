@@ -1,2 +1,2 @@
 # Restaurant
-this is my PHP Project
+this is my PHP Projects
